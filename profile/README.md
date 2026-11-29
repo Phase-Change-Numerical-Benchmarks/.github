@@ -1,17 +1,12 @@
-# Interface Transfer Benchmarks
+# Interface benchmarks
 
-Community-maintained verification and validation benchmarks for numerical
-methods for interfacial heat and mass transfer: conjugate transfer across
-interfaces, mass transfer with reaction, phase change.
+Test cases for numerical methods for interface problems: interface geometry and
+kinematics, interfacial transfer, phase change by diffusion, immiscible
+two-phase flow, phase change with flow.
 
-In the spirit of the historical
-[interface-tracking test-case collections](http://test.interface.free.fr/).
+Each case states its equations, parameters and the quantities to report, and
+comes with a reference solution written in Julia. In the spirit of the
+[CEA collection of test cases for interface tracking](http://test.interface.free.fr/).
 
-## Repositories
-
-- `interface-transfer-benchmarks.github.io`: benchmark definitions, reference
-  data, submitted results, and the website
-
-## Contributing
-
-See `CONTRIBUTING.md` in the main repository.
+- Site: https://interface-benchmarks.github.io
+- Cases and site source: [`interface-benchmarks.github.io`](https://github.com/interface-benchmarks/interface-benchmarks.github.io)
